@@ -1187,7 +1187,7 @@
           <li><a href="#certifications">Certifications</a></li>
           <li><a href="#contact">Contact</a></li>
           <li class="nav-cv">
-            <a href="CV_Hamza_Mezzene_ING4_Cyber_2027.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+            <a class="cv-link" href="CV_Hamza_Mezzene_ING4_Cyber_2027.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
           </li>
         </ul>
       </div>
@@ -1236,18 +1236,18 @@
 
           <p class="availability">
             <span class="l-fr">
-              Disponible pour un stage PFA en cybersécurité à partir du
+              Disponible pour un stage PFA en cybersécurité de 2 mois, à partir du
               <strong>1er juin 2027</strong>.
             </span>
             <span class="l-en">
-              Available for an end-of-studies (PFA) cybersecurity internship from
+              Available for a 2-month end-of-studies (PFA) cybersecurity internship from
               <strong>1 June 2027</strong>.
             </span>
           </p>
 
           <div class="actions">
             <a
-              class="button button-primary"
+              class="button button-primary cv-link"
               href="CV_Hamza_Mezzene_ING4_Cyber_2027.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -1940,7 +1940,7 @@
               LinkedIn
             </a>
             <a
-              class="button"
+              class="button cv-link"
               href="CV_Hamza_Mezzene_ING4_Cyber_2027.pdf"
               download
             >
@@ -1978,6 +1978,18 @@
         en: "Hamza Mezzene | Cybersecurity Portfolio"
       };
 
+      // CV selon la langue : FR ou EN
+      var CV_FILES = {
+        fr: "CV_Hamza_Mezzene_ING4_Cyber_2027.pdf",
+        en: "CV_Hamza_Mezzene_ING4_Cyber_2027_EN.pdf"
+      };
+
+      function updateCvLinks(l) {
+        document.querySelectorAll(".cv-link").forEach(function (a) {
+          a.setAttribute("href", CV_FILES[l]);
+        });
+      }
+
       function currentLang() {
         return docEl.lang === "en" ? "en" : "fr";
       }
@@ -1999,6 +2011,7 @@
         docEl.lang = l;
         docEl.setAttribute("data-lang", l);
         document.title = TITLES[l];
+        updateCvLinks(l);
         langButtons.forEach(function (b) {
           b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === l));
         });
@@ -2242,7 +2255,7 @@
             + "Filtering and NAT: iptables",
           skills: "Cybersecurity · Systems & networks · Development · Data\n(type \"open skills\" for the full list)",
           contact: "email    : mezzenehamza@gmail.com\nlinkedin : linkedin.com/in/hamza-mezzene",
-          cv: "Resume: CV_Hamza_Mezzene_ING4_Cyber_2027.pdf — \"View my CV\" button at the top of the page.",
+          cv: "Resume: CV_Hamza_Mezzene_ING4_Cyber_2027_EN.pdf — \"View my CV\" button at the top of the page.",
           sudo: "Hamza is not in the sudoers file. This incident will be reported.",
           notFound: function (n) { return "command not found: " + n + " — type \"help\""; },
           intro: "Interactive terminal — type \"help\" or click a shortcut below.",
