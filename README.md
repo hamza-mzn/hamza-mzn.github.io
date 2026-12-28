@@ -6,7 +6,7 @@ Code source de mon portfolio, disponible en français et en anglais :
 Élève ingénieur en 4e année Génie Informatique & Cybersécurité à l'ESIN, Université Internationale de Rabat (UIR).
 Classé 4e au Cisco EDGE Cybersecurity CTF – UIR 2026.
 
-**Je recherche un stage PFA de 2 mois en cybersécurité, à partir du 1er juin 2027.**
+**Je recherche un stage assistant ingénieur (PFA) de 2 mois en cybersécurité, à partir du 1er juin 2027.**
 
 ## CV
 
