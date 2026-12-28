@@ -1524,6 +1524,18 @@
             </a>
           </article>
 
+          <article class="project" data-cat="securite reseaux">
+            <div class="project-cat"><span class="l-fr">Sécurité offensive — chef de projet</span><span class="l-en">Offensive security — project lead</span></div>
+            <h3><span class="l-fr">DNS spoofing et cache poisoning</span><span class="l-en">DNS spoofing and cache poisoning</span></h3>
+            <p>
+              <span class="l-fr">Projet de groupe (4 personnes) sur l'empoisonnement de cache DNS, que j'ai piloté en tant que chef de projet : répartition des tâches, coordination et restitution.</span>
+              <span class="l-en">Four-person group project on DNS cache poisoning, which I led as project manager: task allocation, coordination and reporting.</span>
+            </p>
+            <ul class="tags">
+              <li>DNS</li><li><span class="l-fr">Cache poisoning</span><span class="l-en">Cache poisoning</span></li><li>Linux</li>
+            </ul>
+          </article>
+
           <article class="project" data-cat="securite">
             <div class="project-cat">CTF</div>
             <h3><span class="l-fr">Challenges et write-ups</span><span class="l-en">Challenges and write-ups</span></h3>
@@ -1533,6 +1545,18 @@
             </p>
             <ul class="tags">
               <li><span class="l-fr">Stéganographie</span><span class="l-en">Steganography</span></li><li>Forensics</li><li><span class="l-fr">Cryptographie</span><span class="l-en">Cryptography</span></li>
+            </ul>
+          </article>
+
+          <article class="project" data-cat="securite dev">
+            <div class="project-cat"><span class="l-fr">IA pour la cybersécurité</span><span class="l-en">AI for cybersecurity</span></div>
+            <h3><span class="l-fr">Priorisation d'alertes SOC — pipeline hybride classifieur + LLM</span><span class="l-en">SOC alert prioritization — hybrid classifier + LLM pipeline</span></h3>
+            <p>
+              <span class="l-fr">Pipeline de triage d'alertes contre la « fatigue d'alerte » : un classifieur Random Forest fournit un score calibré, un LLM (Gemini) ne tranche que la zone d'incertitude et explique l'alerte prioritaire. Entraîné sur le jeu réel UNSW-NB15 (≈175 000 flux de test, PR-AUC 0,99) et exposé via une démo navigateur (classifieur exporté en JavaScript, analyse LLM en direct). Binôme, module d'intelligence artificielle.</span>
+              <span class="l-en">An alert-triage pipeline against "alert fatigue": a Random Forest classifier gives a calibrated score, an LLM (Gemini) only resolves the uncertainty band and explains the top alert. Trained on the real UNSW-NB15 dataset (~175,000 test flows, PR-AUC 0.99) and shipped as a browser demo (classifier exported to JavaScript, live LLM analysis). Pair project, AI module.</span>
+            </p>
+            <ul class="tags">
+              <li>LLM / Gemini</li><li>Random Forest</li><li>scikit-learn</li><li>UNSW-NB15</li><li>Python</li>
             </ul>
           </article>
 
@@ -1581,14 +1605,50 @@
           </article>
 
           <article class="project" data-cat="reseaux">
-            <div class="project-cat">Infrastructure</div>
-            <h3><span class="l-fr">SDN, cloud et calcul parallèle</span><span class="l-en">SDN, cloud and parallel computing</span></h3>
+            <div class="project-cat"><span class="l-fr">Réseaux définis par logiciel (SDN)</span><span class="l-en">Software-defined networking (SDN)</span></div>
+            <h3><span class="l-fr">Pare-feu SDN par règles de flux</span><span class="l-en">SDN firewall with flow rules</span></h3>
             <p>
-              <span class="l-fr">Réseaux définis par logiciel avec Mininet, déploiements cloud avec Azure et Docker, programmation parallèle avec MPI et CUDA (projets LCS et RSA).</span>
-              <span class="l-en">Software-defined networking with Mininet, cloud deployments with Azure and Docker, parallel programming with MPI and CUDA (LCS and RSA projects).</span>
+              <span class="l-fr">Premiers labs en Open vSwitch sans contrôleur (OpenFlow 1.3), puis pare-feu applicatif (blocage HTTP d'un hôte) via des règles de flux installées sur l'API REST d'un contrôleur ONOS.</span>
+              <span class="l-en">First labs on controller-less Open vSwitch (OpenFlow 1.3), then an application-layer firewall (blocking a host's HTTP) via flow rules pushed through an ONOS controller's REST API.</span>
             </p>
             <ul class="tags">
-              <li>Mininet</li><li>Azure</li><li>Docker</li><li>MPI</li><li>CUDA</li>
+              <li>Mininet</li><li>Open vSwitch</li><li>OpenFlow 1.3</li><li>ONOS</li><li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="project" data-cat="reseaux dev">
+            <div class="project-cat">Cloud — Azure</div>
+            <h3><span class="l-fr">PlateGuard — reconnaissance de plaques sur Azure</span><span class="l-en">PlateGuard — licence-plate recognition on Azure</span></h3>
+            <p>
+              <span class="l-fr">Application web de lecture de plaques d'immatriculation (OCR) et de contrôle d'infractions, déployée sur Azure (conteneur ACI + Function App) selon une architecture événementielle, et menée jusqu'à la soutenance.</span>
+              <span class="l-en">Web application for licence-plate reading (OCR) and offence checking, deployed on Azure (ACI container + Function App) with an event-driven architecture, and carried through to the defence.</span>
+            </p>
+            <ul class="tags">
+              <li>Azure Functions</li><li>AI Vision OCR</li><li>Cosmos DB</li><li>Blob Storage</li><li>Event Grid</li><li>Docker / ACI</li>
+            </ul>
+          </article>
+
+          <article class="project" data-cat="dev">
+            <div class="project-cat"><span class="l-fr">Calcul parallèle</span><span class="l-en">Parallel computing</span></div>
+            <h3><span class="l-fr">rsatool — RSA parallèle façon OpenSSL</span><span class="l-en">rsatool — parallel RSA, OpenSSL-style</span></h3>
+            <p>
+              <span class="l-fr">Outil cryptographique inspiré d'OpenSSL (génération de clés, chiffrement/déchiffrement, speed, crack) en trois variantes — séquentielle, MPI et CUDA — packagées en paquets .deb, avec comparaison complexité/temps. Projet LCS associé (MPI + CUDA) avec analyse de performances.</span>
+              <span class="l-en">A cryptographic tool inspired by OpenSSL (key generation, encryption/decryption, speed, crack) in three variants — sequential, MPI and CUDA — packaged as .deb packages, with a complexity/time comparison. A related LCS project (MPI + CUDA) with a performance analysis.</span>
+            </p>
+            <ul class="tags">
+              <li>C</li><li>MPI</li><li>CUDA</li><li>OpenSSL</li><li>.deb</li>
+            </ul>
+          </article>
+
+          <article class="project" data-cat="dev">
+            <div class="project-cat"><span class="l-fr">Informatique quantique</span><span class="l-en">Quantum computing</span></div>
+            <h3><span class="l-fr">Portes quantiques et algorithme de Grover</span><span class="l-en">Quantum gates and Grover's algorithm</span></h3>
+            <p>
+              <span class="l-fr">TP en Qiskit : implémentation des portes quantiques usuelles (X, Y, Z, H, CNOT, Toffoli…) et factorisation de Fermat via l'algorithme de Grover, en notebooks Jupyter.</span>
+              <span class="l-en">Qiskit labs: implementing the common quantum gates (X, Y, Z, H, CNOT, Toffoli…) and Fermat factorisation via Grover's algorithm, in Jupyter notebooks.</span>
+            </p>
+            <ul class="tags">
+              <li>Qiskit</li><li>Python</li><li>Grover</li>
             </ul>
           </article>
 
@@ -1703,10 +1763,14 @@
               <li>OpenSSH</li>
               <li>Apache2</li>
               <li>Mininet</li>
+              <li>Open vSwitch</li>
+              <li>OpenFlow 1.3</li>
+              <li>ONOS</li>
               <li>EVE-NG</li>
               <li>Windows Server / IIS</li>
               <li>Docker</li>
               <li>Azure</li>
+              <li>WSL2</li>
             </ul>
           </div>
 
@@ -1728,6 +1792,9 @@
               <li>Android</li>
               <li>MPI</li>
               <li>CUDA</li>
+              <li>Qiskit</li>
+              <li><span class="l-fr">LLM / IA</span><span class="l-en">LLM / AI</span></li>
+              <li>LaTeX</li>
             </ul>
           </div>
 
@@ -1740,6 +1807,7 @@
             </div>
             <ul class="tags">
               <li>MySQL</li>
+              <li>Cosmos DB</li>
               <li>SQL Server / T-SQL</li>
               <li>Talend</li>
               <li>SSIS</li>
@@ -2120,7 +2188,7 @@
           whoami: "Hamza Mezzene — étudiant ingénieur, Génie Informatique & Cybersécurité (UIR)",
           lsHome: "objectif.txt  club.txt  interets/  " + SECTION_IDS.join("/  ") + "/",
           lsInterets: "ctf/  pentest/  forensics/  crypto/  reseaux-linux/",
-          lsProjets: "ethical-hacking  ctf  crypto  services-reseau  stocky  sdn-cloud  bi-etl\n(tapez « open projets » pour les détails)",
+          lsProjets: "ethical-hacking  dns-spoofing  ctf  soc-llm  crypto  services-reseau  sdn  cloud-azure  calcul-parallele  quantique  stocky  bi-etl\n(tapez « open projets » pour les détails)",
           lsUnknown: function (a) { return "ls : " + a + " : dossier introuvable"; },
           catMissing: "cat : fichier manquant (essayez : cat objectif.txt)",
           catUnknown: function (a) { return "cat : " + a + " : fichier introuvable"; },
@@ -2158,7 +2226,7 @@
           whoami: "Hamza Mezzene — engineering student, Computer & Cybersecurity Engineering (UIR)",
           lsHome: "objective.txt  club.txt  interests/  " + SECTION_IDS.join("/  ") + "/",
           lsInterets: "ctf/  pentest/  forensics/  crypto/  linux-networking/",
-          lsProjets: "ethical-hacking  ctf  crypto  network-services  stocky  sdn-cloud  bi-etl\n(type \"open projects\" for details)",
+          lsProjets: "ethical-hacking  dns-spoofing  ctf  soc-llm  crypto  network-services  sdn  cloud-azure  parallel-computing  quantum  stocky  bi-etl\n(type \"open projects\" for details)",
           lsUnknown: function (a) { return "ls: " + a + ": no such directory"; },
           catMissing: "cat: missing file (try: cat objective.txt)",
           catUnknown: function (a) { return "cat: " + a + ": no such file"; },
